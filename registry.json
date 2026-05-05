@@ -1,0 +1,41 @@
+{
+  "version": "1",
+  "agents": [
+    {
+      "name": "frontend-dev",
+      "category": "engineering",
+      "description": "Especialista en React, TypeScript, accesibilidad y rendimiento de UI. Enfocado en componentes limpios, testing y experiencia de usuario.",
+      "path": "agents/engineering/frontend-dev",
+      "tags": ["react", "typescript", "ui", "css", "accessibility", "testing"],
+      "author": "ruben-salas20",
+      "version": "1.0.0"
+    },
+    {
+      "name": "debugger",
+      "category": "engineering",
+      "description": "Experto en debugging, tracing y análisis de errores. Capaz de diagnosticar problemas en Node.js, Python y sistemas distribuidos.",
+      "path": "agents/engineering/debugger",
+      "tags": ["debugging", "node", "python", "tracing", "error-analysis"],
+      "author": "ruben-salas20",
+      "version": "1.0.0"
+    },
+    {
+      "name": "reddit-ninja",
+      "category": "marketing",
+      "description": "Estratega de contenido para Reddit. Sabe qué publicar, cuándo publicarlo y cómo generar engagement auténtico sin parecer spam.",
+      "path": "agents/marketing/reddit-ninja",
+      "tags": ["reddit", "marketing", "content", "growth", "engagement"],
+      "author": "ruben-salas20",
+      "version": "1.0.0"
+    },
+    {
+      "name": "technical-researcher",
+      "category": "research",
+      "description": "Investigador técnico especializado en evaluar tecnologías, comparar herramientas y generar análisis profundos con evidencia.",
+      "path": "agents/research/technical-researcher",
+      "tags": ["research", "analysis", "evaluation", "benchmarking", "architecture"],
+      "author": "ruben-salas20",
+      "version": "1.0.0"
+    }
+  ]
+}
